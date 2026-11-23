@@ -3,6 +3,7 @@
 [![npm](https://img.shields.io/npm/v/@nutrikit/sdk?label=%40nutrikit%2Fsdk)](https://www.npmjs.com/package/@nutrikit/sdk)
 [![Live](https://img.shields.io/badge/live-nutrikit.onrender.com-e0462b)](https://nutrikit.onrender.com)
 
+//comment
 A self-hostable nutrition API, with a website, a developer portal, a JavaScript SDK and an MCP server.
 
 **Try it:** [nutrikit.onrender.com](https://nutrikit.onrender.com) (free API key) ·
